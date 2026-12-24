@@ -2,7 +2,7 @@
 %“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R
+/F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 10 0 R
 >>
 endobj
 2 0 obj
@@ -12,33 +12,92 @@ endobj
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/BaseFont /Times-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
 >>
 endobj
 4 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (mailto:sumitsharmaonline440@gmail.com)
->> /Border [ 0 0 0 ] /Rect [ 144.3212 727.0554 306.8732 739.5354 ] /Subtype /Link /Type /Annot
+/BaseFont /Times-Roman /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
 >>
 endobj
 5 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.linkedin.com/in/sumit-sharma-662112320/)
->> /Border [ 0 0 0 ] /Rect [ 315.5468 727.0554 354.8588 739.5354 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (mailto:sumitsharmaonline440@gmail.com)
+>> /Border [ 0 0 0 ] /Rect [ 177.5492 694.8 328.9384 708.4 ] /Subtype /Link /Type /Annot
 >>
 endobj
 6 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/sumitjio)
->> /Border [ 0 0 0 ] /Rect [ 363.5324 727.0554 395.8972 739.5354 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.linkedin.com/in/sumit-sharma-662112320/)
+>> /Border [ 0 0 0 ] /Rect [ 341.6584 694.8 380.518 708.4 ] /Subtype /Link /Type /Annot
 >>
 endobj
 7 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 6 0 R ] /Contents 11 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
+/A <<
+/S /URI /Type /Action /URI (https://leetcode.com/u/codewithsumitsharma121/)
+>> /Border [ 0 0 0 ] /Rect [ 393.238 694.8 434.4508 708.4 ] /Subtype /Link /Type /Annot
+>>
+endobj
+8 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/sumitjio)
+>> /Border [ 0 0 0 ] /Rect [ 148.9027 680.85 234.6037 694.45 ] /Subtype /Link /Type /Annot
+>>
+endobj
+9 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://portfolio-five-lemon-1ly03wpf4b.vercel.app/)
+>> /Border [ 0 0 0 ] /Rect [ 314.7503 680.85 503.1547 694.45 ] /Subtype /Link /Type /Annot
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Times-Italic /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
+>>
+endobj
+11 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://portfolio-five-lemon-1ly03wpf4b.vercel.app/#campusdesk)
+>> /Border [ 0 0 0 ] /Rect [ 246.091 494.9 308.725 508.9 ] /Subtype /Link /Type /Annot
+>>
+endobj
+12 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/sumitjio/campusdesk)
+>> /Border [ 0 0 0 ] /Rect [ 321.925 494.9 354.925 508.9 ] /Subtype /Link /Type /Annot
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://portfolio-five-lemon-1ly03wpf4b.vercel.app/#linkloom)
+>> /Border [ 0 0 0 ] /Rect [ 300.783 433.5 363.417 447.5 ] /Subtype /Link /Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://portfolio-five-lemon-1ly03wpf4b.vercel.app/#neighborly)
+>> /Border [ 0 0 0 ] /Rect [ 343.562 372.1 406.196 386.1 ] /Subtype /Link /Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://portfolio-five-lemon-1ly03wpf4b.vercel.app/#ecommerce-backend)
+>> /Border [ 0 0 0 ] /Rect [ 362.779 325.05 425.413 339.05 ] /Subtype /Link /Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/Annots [ 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R ] /Contents 20 0 R /MediaBox [ 0 0 612 792 ] /Parent 19 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -46,53 +105,62 @@ endobj
 >> /Type /Page
 >>
 endobj
-8 0 obj
+17 0 obj
 <<
-/PageMode /UseNone /Pages 10 0 R /Type /Catalog
+/PageMode /UseNone /Pages 19 0 R /Type /Catalog
 >>
 endobj
-9 0 obj
+18 0 obj
 <<
-/Author (Sumit Sharma) /CreationDate (D:20261225012332+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261225012332+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Sumit Sharma - R\351sum\351) /Trapped /False
+/Author (Sumit Sharma) /CreationDate (D:20261225015447+05'00') /Creator (anonymous) /Keywords () /ModDate (D:20261225015447+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (Sumit Sharma - Java Backend and Flutter Developer) /Trapped /False
 >>
 endobj
-10 0 obj
+19 0 obj
 <<
-/Count 1 /Kids [ 7 0 R ] /Type /Pages
+/Count 1 /Kids [ 16 0 R ] /Type /Pages
 >>
 endobj
-11 0 obj
+20 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1930
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3422
 >>
 stream
-Gb!#\9lo#Z&A@sBoP'6Mb)/Z\E*LPAK?ZH;;>0(o+:Ve3UesT+*:L)g*XQZB@&"pA.Rb4oNM_'6qt986&?tXmlLu\/\-V'lQiOB7>QAb<(W%V[_R$FYAFlT5R$R.72?[@4oGl2rICO)s4cAr[0Q#Db:&lX*G&>8%R@KsFo&KuaB'@)944#T"U)e>f<Q5ctQ;hJg*J@cBr)7t@KWffqSR'S!RJ4(6&nn&o8J;?#bpB0DB6$/9Va(-_O8`\lST.g^`?b?^=*./FaOVmW"d:N5@=+lZrtMV-l>sJ4f:2t"C?]!;I?r&&rK#DfN=D990rJu/qZ51o0eoT7kCMmmDID]c#HgS^?)>hP=f5$U.F4FJ>(7n;jf',SXP*Q,drnK`4C>@<P+ThN-!)1gH&EZ+?mitt*q8X`<NP"^T&mA6%,<HiD7f,l5:Of_1[k(>*V4+kltdh=8CJkBKQ$<CN[N<'iKu<#]7&^VKCUrm%5pcenD/,G#g.Q-e17qQ&X:aPFr.2`r,r8g.k9@$Z\YqM@R0N%7X9SnA!6!]<-c\u,&(:ZKrYRWf9`7`#o==PitAdp7Z/JP&QN)sASjg/gbrZ5=]*qb&4/\)jI/T?1uNqc-*V=?P)X7K.u'X[Ie7M7$_`&3BoEdi7Z']^+f:,`WFQaC9!Wd=aULrX+jjt(U+I5[op5t@``@E?p7+H-CbVd7MP4VK;s*2)(T#fZ^r/5NWl!0A_p)`=T>Kr@17c]oGdi"6'OG+lDG>J$/)'kjb^%@raEGt_fp9O++dL3#0pc]O9*Y>e/Xq5_,pY:>T>sk!(hTe*\N$*(0*kl'+@jFjd3*!r&/n(DlsSRmL91JXZ]@&TqIs][XXI0n)1HK9JFB#<#\.[ZR^$,F[-8n`6sB#8#91[-fj=qG2jFD7me%MS]E'uOWc'HjEr;-ob\T*V%DpL(OHQg:>DoBK*;e>G%68RE"r&Ms*3sSg584D7jEPhY#;9s*F;c)[H=&h,?SkfCa!Y1.q;H_3?2'-m6b9/plAS$J_[:3'KHMJ>W]qSY>a5I]emBOGf/'7k#8E5[Gf=r9Cri$AOAUDZ!6$akkWGtUM*UK9LS(3[5N4Gu;CY<Q-!$8))iaP3HVgLpcZO-4Ugi''%i3,nTlh.+%`^gZS5O4$K'U#rjrCMF;B`=j!3h6CT'6I\_/PRG#g)VN^B+6p$9m?A1%@S>3OE,.A5b&H,EDG;#7WNpU'fR<6g!>e'<j6T`AeGR"d-lk7.P)M'r)=hKEu_@$FE!!F7j31CQ>DCcs$gUL_)mm,QBV32U6NpJso)-"fS73<O.:O5fT.`V3*0/)ZUHL`#Na6Gd<hIM=LNI#J;rq%nG]&K2]+l2Pd/\0buOfWZ:?$L#]'#+m!L8"30hnZt*m%AcGrmJ[*oXQKfHjG.nMIbj`GHMaUf8R'3nMc*1+qMUo^j(5$al93+lgT6Oaba9682RKjdH=Wl^-Ph5G$XXQa&3WVnui&C5d1nEJq@5sj"6uCa=/eM#OAZeg+8F].C.>mt$aB]gIrE&P82g-h]=Or-q9eYfb`/?m;Q*'KVH7C%a2qMB7;;7sGp?As(B_Zl"%jrH;g:7*h)T/h/Wab[_'tZ.e(+niVdX_eaiTTZHpP;uB(7tA0kTa>63;)6n,2RP4UB?XU/4":FoTMo=]7b%SmQ&"(iP))UP`]GFrOZZYE-^2n^i\EHX$o!33TA)_r>6H3m_[(jdbndCrL4u&#N=b$8N7Tqd&sh/h6$RrEFlc5IUXPZQ`#kbee,SaCA/tZlBj8uFsnKo!3Iq45fs;W3ZfOi1bsp<I)ifG..HXd=E=H@?&MtAYKZ4f,?Bc0VK!;#WtHU''jkXCA2l%h=gf1#2BfhV0fK+CdL,.kbN9`QW+fq(6XKMj#A]H&31+\[o04_5>\cMHEGI?boThn'!k]0,1gsS5]grU&r=@mdUX&~>endstream
+Gau0F?$"a]%XmfL^rpopmWDW/hmuVL3)8ej9s_+R4$1n->,#jkP3>P1::%8kIR-SlALHjpM;6B%OrOQH!$3,1U0uo/WdfaP_"eu,>uI=Bba1S3@`*R#j7sYmg]Z)'cRko@8dsT74U6dW>)jI#Z!?r%j@XiOf!8#f-'eY)9jsX1he0Ej-ZbZ'(uBW]rW_u_0`OX9"/SEOTGI'5/Hud,UlHBN^CTF)LD&L>(3n=SY+q80*.ApFq/Gt?I!#H+j0.M-Qg=/N^jcA;Vml7X?8kZ@NNdpO`77>E`&!mj"pPNA[78n,n@*1;e2gndofV6dJI-5PW<JqDH'uZ@^1K-3,"ppSgU?Xu<Qa<SKHb7^s-\V2pMYlT_#9b(/`)0q/CPttjkKViJ_;^D[q[!g!FC"9C`!*lgY\1(ZX5er:EN^t`@r=rR)[f"O!`QO][7@f^#9pKTmi'JBEXpP(P,"KX0#jRGqfpDJ#4_73Q`#DKfdm@Na-#l`6Ku^Ql80YD8u_0a,O6hZ1i8.Tj76U%r,VR)5t9GB,)6KEhPD742$upa5WN!AhVXZL4]skd6XpD2,ANiQ^6"<p*UO921[Gu&$7ik16&a_2F80POi4!W"N;SC3Q=AC)c^NDe9mSO<+KVuGqc>sc-fp[/XIVV#hs0eRDaGXFe%rU:re#)V^Dj@2\2W<f<n2CQZ@NGj`3JQ9tjjAVgt&soC1o"D51BJg#E-e7V>ndj4B#p2Uj\Q>b\W[NR+S\n-t%OL@#CtCnU/F;9Hb<82k+r--X5nB-E$cMn!"`(6tuZ^^:p-H9WIe4miqjJCssupX_b6'3LK='#A-W(@(c6NZ;.:_9I3_LZ.nOLGFps'msOrVET5KD-h%n7>Y)Gqi+Q9c@m[28K5dg,0!VNXC.,+Z4)Xho#`YPXG"N'UcH@2N.1e45Ku4'_hIKD+_50RJq\Cg5E7OIRcWj[6TVK/mR`#"`N!B$+-/Tj9h$U$5#%p'flJpeE(H08qYD=iO8[h`3!\ufZL(g&9SPAm0E:Rlc@8[s.J8L6Qn:04N<*9<=U_\7X.Q^p`gbs:\%d/n?@Wu$C]#_!EPg[dDg<Nb.F3kmf7t*WpT1g73kkkQbT\Lq#\HLC`F8h6Z/c:YEu:4^)Qef_<l?1$^aKe+Ud*-4+aL8/5_,lu^j2L5Dpe@ald5fH5[;KMBkm%b_&agTd'GB,".9%&3e2".(G!W#oaQuA][o#&L+3>KPX"sF(H`KXans:r$`cp)bmd/s)Sd*f;3:7V;C"*q#I58lFb,R>T\ro4HiRMdTP3!YDAQkbP^o"+r6aj,/XKEWdV&iOM"47$4R:N$Q9u@CgT.p\,n(:qI$kDpQkt"(<F9+7=^F7R4=k'HpHkIiOij9m3/b_'^Hh-^<s>`Zf,r&.q/ZPg0`nHL'`_=e]`>9rKY=)k,DH@_^YnqDnZqO0jEG'reA*i"gh<mel<JNE<T.o'8%YQe7g<`A5G6&C]?'G/-;?pE%ch-mqTct[,$nYES3N&fm_u/I`Wd!D'[Lmdqd8ouDZ*oemkjGt,=lbr^B1$?ZK=VKm01OJh>\tXs5.3QV)bi1B@k:rF^'2/,]^-c\5li3"F1t"R=[pdTcN#q="LTfJ>HkAYQn^N"VsI[1jDh15F+RWj;gRPK!$e9Gn,,0k#%Oc9d<f1!'a$e?f2YX:k*pDV_liJOh_dC!aL)<i<kH"df#7R@@<d`E`e6H>^c<BX]rV#@X/i"fmpHRMqVIZJJ(W3)Ed2$/Jn-B%*U[1KIO2C5E$f1NZq41//CbcePJsT*>Nk)>cQHqYV>.*!k@<QWAMD$RbpFK9B@s4'tERfbIl$X],(RNVn5tl]1^)Y=RUC/+>AUiq^i6qJoh6.;P[l@dWS1-OPBD/(jqB(^3+6]In45i`&j(\WkttVB4Dm<OQ]ldVI"]N>"CKp?-dJQI,Bjc>9?OJ#.HNib]fjj>QKCnp-[Wp,"9'Y@s=(d3Yl-WJj'Q2<_2;s'dcE65D9YgGR"D\hfkGAI;OCB58ZP7-Q;4oJaaHkg(?BNEDcOX+dgd;L2C(?,:H<_*p3kOmfaJ^%1B`?`J2PlKS_ce;i#9q4S7\?21Dr/QP1t@k_`ra6EV@MFXS0ib=ju".pZ&^WE#tbOeGk3ZTP/R,Hc:(_LT_gTg.U*aDq-DN^F<Sd^K)8CsXra&a$>arF)@Y>j+HPlS,OTB+[e-#oH2<nLN/g.l#CkNEo2#P'l/Fhbg&J:9_,;Oim.K]G$,rEi(5c/3/aqYZV@h#e2#bKYKB?2Y\)<Q!E2r"A&$G1V>\OMGi9M\S>k@d=Ep!_2cGtSQd#s'b`pTgSu-1MN!=mWqIC&JhDmZDpIB;;0VXA#JTAZ(3V<aKN(>ZBt'1L`=o^8^W0\r`nrF@;FcZ<9RD.&MDS>2"AmFRqJ2X=m%r(&/Str,3hf9'L)?^8B/3Br2q;g3%km:"38S.<q?%/X,i55Hf-*U.cR#HW=kfg+[)q#bGV*O+q:k0-7O*?ZA!70=k1tOjh3#aY9W'tqTK7c3>ocl`)()2O?.D1@>@^]1<BSgo;/)d%:a?Q3_?KD\3d'9rB&N"c)SYba68BBMT!A:'"Js'/h6nAqLs=`H(JR<,)/k;oRm&u<m!#biHoVek-c:h@EtR'qXF,U7<<QK""r'Nrpnt?).r;!Rfhqs2#8Et<X^*:H)gAc:?0+l-OMj]"`0:ZJk2>aem.?S5GLV/AXmT?@`#$GJp5rsW/E2Z]f%>deFfX;"2ZUIh;-6GiAg5kD7Bm2L?6:_9=S5D-R;XIWPh8am>]/T+*eip.Y:=)2D_3fjJ-7a'?aE'rOFBQ7"N:#Y[[tMoa1+eu<VCCDkC&&T3pKFl;h_oII\@>o6\dDP+tcs/3Y*P"F`]u./'HR'?KoeWj&9HQ2X4M8"Z6uDel0JW=*d&/VLb]rW@h*c\"ho0o&]-SB,T4>Jm=pZ<7egRAPd1L.UIBqjuco7e+_nS%[9c0)7kWF<A"%d/R`H98m=dK9Jm:.`XK^k5($9d^$>X`pDu#)hgXn]I0GKte.cZm*>.=1R5,*;R9[/ON(uqW^>`gf*`7FaD#j%Vlp!4/+QNICRm&J\ag*=7N<?fB9-&M\f/qhdUZ\G[Jsn`[`]*M2jeU&B)8([^kegs/Fo6N4orKr.Wm6`MD`uT/rFDpBm"W>$Th4!!(AbW_7U-`!;H<Hd%=b:n;V*(C+1-1U(os3in>bE"HaSYtV9JT?3<uGS=uWD-%%89Q-MXUk"pQer9>4`t(gEcH4?CL8KfX`M'VIp<NCgmbc<,%P]"P7&BP*pfkpd+BH!SWU*HlTf$WgbRX/_qq@lI$&"Vuf6;6rUnMjLG(^nj)r'hO5c"@#hm"'I"7MaXYr/0V*pcUrBoH+?e#oHVsii%'un<Qo3VoR/R%JOneQP^;c&ahCDq&,kcVHBGf(ESE-0^HI%n=`*/a+n4WDH\hl-~>endstream
 endobj
 xref
-0 12
+0 21
 0000000000 65535 f 
 0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000510 00000 n 
-0000000713 00000 n 
-0000000892 00000 n 
-0000001127 00000 n 
-0000001196 00000 n 
-0000001489 00000 n 
-0000001549 00000 n 
+0000000123 00000 n 
+0000000230 00000 n 
+0000000338 00000 n 
+0000000447 00000 n 
+0000000630 00000 n 
+0000000826 00000 n 
+0000001017 00000 n 
+0000001192 00000 n 
+0000001391 00000 n 
+0000001502 00000 n 
+0000001709 00000 n 
+0000001892 00000 n 
+0000002097 00000 n 
+0000002304 00000 n 
+0000002520 00000 n 
+0000002793 00000 n 
+0000002863 00000 n 
+0000003169 00000 n 
+0000003230 00000 n 
 trailer
 <<
 /ID 
-[<cbfe61506d2842f2251a5abce891bf22><cbfe61506d2842f2251a5abce891bf22>]
+[<e17ffb9acdb3f883d391f4411d84237c><e17ffb9acdb3f883d391f4411d84237c>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 9 0 R
-/Root 8 0 R
-/Size 12
+/Info 18 0 R
+/Root 17 0 R
+/Size 21
 >>
 startxref
-3571
+6744
 %%EOF
